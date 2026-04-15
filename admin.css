@@ -1,0 +1,13 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.admin{
+    width: 300px;
+    height: 200px;
+    font-size: 30px;
+    cursor: pointer;
+}
